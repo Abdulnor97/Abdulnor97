@@ -1,8 +1,6 @@
-# 👋 Hi, I'm Abdulkadir Nor 
+# 👋 Hi there, I'm Abdulkadir Nor 
 
-### 📊 Data Analyst | Power BI, SQL & Excel Specialist
-
-Welcome to my GitHub profile! I am a Data Analyst focused on data modeling, writing relational database queries, building interactive dashboards, and transforming raw data into clear, actionable insights using **Power BI**, **SQL**, and **Excel**.
+I am a Data Analyst focused on data modeling, writing relational database queries, building interactive dashboards, and transforming raw data into clear, actionable insights using **Power BI**, **SQL**, and **Excel**.
 
 ---
 
