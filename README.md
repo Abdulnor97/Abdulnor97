@@ -11,7 +11,7 @@
 
 ## 📌 Featured Projects
 
-- **[Bank Transactions Analysis | SQL & Power BI](https://github.com/Abdulnor97/Bank_Project_Analysis)** – Analyzing 5 million synthetic banking transactions to explore transaction trends, branch performance, customer channels, and loan default risk.
+- **[Bank Transactions Analysis | SQL & Power BI](https://github.com/Abdulnor97/Bank_Project_Analysis_Portofolio)** – Analyzing 5 million synthetic banking transactions to explore transaction trends, branch performance, customer channels, and loan default risk.
 - **[Somali Cross-Border Healthcare Portfolio](https://github.com/Abdulnor97/Somali-Cross-Border-Healthcare-Portfolio)** – Exploring overseas healthcare spending and patient travel trends using Power BI and Excel.
 - **[Power BI Data Jobs Portfolio](https://github.com/Abdulnor97/Power-BI-Data-Jobs-Portfolio)** – Analyzing global data job postings, salary trends, and in-demand skills.
 - **[Excel Data Analytics Portfolio](https://github.com/Abdulnor97/Excel-Data-Analytics-Portfolio)** – Exploring salary benchmarks and skill demand using Power Query, Power Pivot, and Excel formulas.
