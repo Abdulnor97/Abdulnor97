@@ -5,7 +5,6 @@
 ## 👨‍💻 About Me
 I am a self-taught data analyst who turns raw data into clear answers. Before moving into data, I worked at a local pharmacy, where I tracked inventory and sales and built dashboards to monitor stock. That taught me how data supports real daily decisions, and I want to bring that mindset to a data team.
 
-I am looking for my **first junior data analyst role**, remote or on-site. 🌍
 
 ## 🔭 What I'm Up To
 - 🔭 **Working on:** Large-scale SQL projects (like a 5-million-row bank transactions analysis) and interactive Power BI dashboards.
