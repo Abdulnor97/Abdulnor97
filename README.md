@@ -1,27 +1,48 @@
-[![Typing header](https://gitshine.com/typing?lines=Hi,+I'm+Abdulkadir+%F0%9F%91%8B;Junior+Data+Analyst+%7C+SQL+%7C+Power+BI+%7C+Excel&style=hero)](https://gitshine.com/widgets)
+# Hi, I'm Abdulkadir Nor Salah 👋
 
-- 🔭 **I'm working on:** Building data analytics projects, exploring datasets, and developing interactive Power BI dashboards.
-- 🌱 **I'm learning:** Python for Data Analytics, statistics, and data analysis techniques.
-- 💬 **Ask me about:** SQL, PostgreSQL, Excel, Power BI, data cleaning, and data visualization.
-- ⚡ **Fun fact:** I enjoy transforming complex datasets into clear insights that support better decisions.
+### 📊 Junior Data Analyst | SQL · Excel · Power BI
+--- 
+## 👨‍💻 About Me
+I am a self-taught data analyst who turns raw data into clear answers. Before moving into data, I worked at a local pharmacy, where I tracked inventory and sales and built dashboards to monitor stock. That taught me how data supports real daily decisions, and I want to bring that mindset to a data team.
 
-## 🛠️ Tech I Use
+I am looking for my **first junior data analyst role**, remote or on-site. 🌍
 
-[![Skills](https://gitshine.com/skills?i=postgresql,sql,microsoftexcel,powerbi,dax,powerquery,git,github,python)](https://gitshine.com/widgets)
+## 🔭 What I'm Up To
+- 🔭 **Working on:** Large-scale SQL projects (like a 5-million-row bank transactions analysis) and interactive Power BI dashboards.
+- 🌱 **Learning:** Python for data analysis and statistics.
+- 💬 **Ask me about:** SQL, PostgreSQL, Excel, Power BI, data cleaning and data visualization.
+- ⚡ **Fun fact:** I enjoy turning complex datasets into clear insights that support better decisions.
+
+## 🛠️ Tech Stack
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-00758F?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Python](https://img.shields.io/badge/Python-Upcoming-6B7280?style=for-the-badge&logo=python&logoColor=white)
 
 ## 📌 Featured Projects
-
-- **[Bank Transactions Analysis | SQL & Power BI](https://github.com/Abdulnor97/Bank_Project_Analysis_Portofolio)** – Analyzing 5 million synthetic banking transactions to explore transaction trends, branch performance, customer channels, and loan default risk.
-- **[Somali Cross-Border Healthcare Portfolio](https://github.com/Abdulnor97/Somali-Cross-Border-Healthcare-Portfolio)** – Exploring overseas healthcare spending and patient travel trends using Power BI and Excel.
-- **[Power BI Data Jobs Portfolio](https://github.com/Abdulnor97/Power-BI-Data-Jobs-Portfolio)** – Analyzing global data job postings, salary trends, and in-demand skills.
-- **[Excel Data Analytics Portfolio](https://github.com/Abdulnor97/Excel-Data-Analytics-Portfolio)** – Exploring salary benchmarks and skill demand using Power Query, Power Pivot, and Excel formulas.
-- **[SQL Data Analytics Portfolio](https://github.com/Abdulnor97/SQL-Data-Analytics-Portfolio)** – Practicing PostgreSQL queries, relational data analysis, JOINs, CTEs, and aggregations.
-
-## 📬 Connect with Me
-
-- 💼 **LinkedIn:** [Abdulkadir Nor](https://www.linkedin.com/in/abdulkadirnor/)
-- 📧 **Email:** abdukhadirnor@gmail.com
-
+- 🏦 **[Bank Transactions Analysis (SQL & Power BI)](https://github.com/Abdulnor97/Bank_Project_Analysis_Portofolio)**: Analysing 5 million synthetic banking transactions to explore growth, branch performance, customer channels and loan default risk.
+- 🏥 **[Somali Cross-Border Healthcare Portfolio](ADD-LINK)**: Exploring overseas healthcare spending and patient travel trends using Power BI and Excel.
+- 📈 **[Power BI Data Jobs Portfolio](ADD-LINK)**: Analysing global data job postings, salary trends and in-demand skills.
+- 📗 **[Excel Data Analytics Portfolio](ADD-LINK)**: Exploring salary benchmarks and skill demand using Power Query, Power Pivot and Excel formulas.
+- 🗄️ **[SQL Data Analytics Portfolio](https://github.com/Abdulnor97/SQL-Data-Analytics-Portfolio)**: Practising PostgreSQL queries, relational data analysis, JOINs, CTEs and aggregations.
 ---
 
-*"Data isn't just numbers; it's the foundation for better decisions."*
+## 📫 Connect With Me
+- 💼 **LinkedIn:** [Abdulkadir Nor](https://www.linkedin.com/in/abdulkadirnor/)
+- 📧 **Email:** [abdukhadirnor@gmail.com](mailto:abdukhadirnor@gmail.com)
+- 📸 **Instagram:** [@abdulnor99](https://www.instagram.com/abdulnor99/)
+
+--- 
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abdulnor97/Abdulnor97/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abdulnor97/Abdulnor97/output/github-snake.svg" />
+  <img alt="snake animation" src="https://raw.githubusercontent.com/Abdulnor97/Abdulnor97/output/github-snake.svg" />
+</picture>
+
+---
+*"Data isn't just numbers; it's the foundation for better decisions."* 💡
