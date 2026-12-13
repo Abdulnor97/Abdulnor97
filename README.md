@@ -27,7 +27,8 @@ I am a self-taught data analyst who turns raw data into clear answers. Before mo
 - 🏥 **[Somali Cross-Border Healthcare Portfolio](ADD-LINK)**: Exploring overseas healthcare spending and patient travel trends using Power BI and Excel.
 - 📈 **[Power BI Data Jobs Portfolio](ADD-LINK)**: Analysing global data job postings, salary trends and in-demand skills.
 - 📗 **[Excel Data Analytics Portfolio](ADD-LINK)**: Exploring salary benchmarks and skill demand using Power Query, Power Pivot and Excel formulas.
-- 🗄️ **[SQL Data Analytics Portfolio](https://github.com/Abdulnor97/SQL-Data-Analytics-Portfolio)**: Practising PostgreSQL queries, relational data analysis, JOINs, CTEs and aggregations.
+- 🗄️ **[SQL Data Analytics Portfolio](https://github.com/Abdulnor97/SQL-Data-Analytics-Portfolio)**: Practising PostgreSQL queries, relational data analysis, JOINs, CTEs and aggregations 
+- 👥 [Somali Youth Survey Portfolio](https://github.com/Abdulnor97/Somali_youth_survey_portofolio): Power BI dashboard exploring marriage delay, income and wedding costs among Somali youth 
 ---
 
 ## 📫 Connect With Me
