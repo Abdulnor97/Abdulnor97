@@ -1,4 +1,4 @@
-# Hi, I'm Abdulkadir Nor Salah 👋
+# Hi, I'm Abdulkadir Nor  👋
 
  ### 📊 Junior Data Analyst | SQL · Excel · Power BI
 --- 
