@@ -23,12 +23,13 @@ I am a self-taught data analyst who turns raw data into clear answers. Before mo
 ![Python](https://img.shields.io/badge/Python-Upcoming-6B7280?style=for-the-badge&logo=python&logoColor=white)
 
 ## 📌 Featured Projects
-- 🏦 **[Bank Transactions Analysis (SQL & Power BI)](https://github.com/Abdulnor97/Bank_Project_Analysis_Portofolio)**: Analysing 5 million synthetic banking transactions to explore growth, branch performance, customer channels and loan default risk.
-- 🏥 **[Somali Cross-Border Healthcare Portfolio](ADD-LINK)**: Exploring overseas healthcare spending and patient travel trends using Power BI and Excel.
-- 📈 **[Power BI Data Jobs Portfolio](ADD-LINK)**: Analysing global data job postings, salary trends and in-demand skills.
-- 📗 **[Excel Data Analytics Portfolio](ADD-LINK)**: Exploring salary benchmarks and skill demand using Power Query, Power Pivot and Excel formulas.
-- 🗄️ **[SQL Data Analytics Portfolio](https://github.com/Abdulnor97/SQL-Data-Analytics-Portfolio)**: Practising PostgreSQL queries, relational data analysis, JOINs, CTEs and aggregations 
-- 👥 [Somali Youth Survey Portfolio](https://github.com/Abdulnor97/Somali_youth_survey_portofolio): Power BI dashboard exploring marriage delay, income and wedding costs among Somali youth 
+
+- 🏦 [Bank Transactions Analysis (SQL & Power BI)](https://github.com/Abdulnor97/Bank_Project_Analysis_Portofolio): Analysing 5 million synthetic banking transactions to explore growth, branch performance, customer channels and loan default risk.
+- 🏥 [Somali Cross-Border Healthcare Portfolio](https://github.com/Abdulnor97/Somali-Cross-Border-Healthcare-Portfolio): Exploring overseas healthcare spending and patient travel trends using Power BI and Excel.
+- 📈 [Power BI Data Jobs Portfolio](https://github.com/Abdulnor97/Power-BI-Data-Jobs-Portfolio): Analysing global data job postings, salary trends and in-demand skills.
+- 📗 [Excel Data Analytics Portfolio](https://github.com/Abdulnor97/Excel-Data-Analytics-Portfolio): Exploring salary benchmarks and skill demand using Power Query, Power Pivot and Excel formulas.
+- 🗄️ [SQL Data Analytics Portfolio](https://github.com/Abdulnor97/SQL-Data-Analytics-Portfolio): Practising PostgreSQL queries, relational data analysis, JOINs, CTEs and aggregations.
+- 👥 [Somali Youth Survey Portfolio](https://github.com/Abdulnor97/Somali_youth_survey_portofolio): Power BI dashboard exploring marriage delay, income and wedding costs among Somali youth.
 ---
 
 ## 📫 Connect With Me
