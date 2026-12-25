@@ -7,8 +7,8 @@ I am a self-taught data analyst who turns raw data into clear answers. Before mo
 
 
 ## 🔭 What I'm Up To
-- 🔭 **Working on:** New SQL and Power BI portfolio projects, building on large-scale work like my 5-million-row bank transactions analysis.
-- 🌱 **Learning:** Python for data analysis and statistics.
+- 🌱 **Learning:** Python for data analysis, KoboToolbox for data collection, and statistics.
+- 🎯 **Focus right now:** Building my Python, KoboToolbox and statistics skills to complement my SQL, Excel and Power BI work.
 - 💬 **Ask me about:** SQL, PostgreSQL, Excel, Power BI, data cleaning and data visualization.
 - ⚡ **Fun fact:** I enjoy turning complex datasets into clear insights that support better decisions.
 
