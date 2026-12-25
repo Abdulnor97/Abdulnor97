@@ -24,7 +24,7 @@ I am a self-taught data analyst who turns raw data into clear answers. Before mo
 
 ## 📌 Featured Projects
 
-- 🏦 [Bank Transactions Analysis (SQL & Power BI)](https://github.com/Abdulnor97/Bank_Project_Analysis_Portofolio): Analysing 5 million synthetic banking transactions to explore growth, branch performance, customer channels and loan default risk.
+- 🏦 [Bank Transactions Analysis (SQL & Power BI)](https://github.com/Abdulnor97/Bank_Project_Analysis_Portofoli): Analysing 5 million synthetic banking transactions to explore growth, branch performance, customer channels and loan default risk.
 - 🏥 [Somali Cross-Border Healthcare Portfolio](https://github.com/Abdulnor97/Somali-Cross-Border-Healthcare-Portfolio): Exploring overseas healthcare spending and patient travel trends using Power BI and Excel.
 - 📈 [Power BI Data Jobs Portfolio](https://github.com/Abdulnor97/Power-BI-Data-Jobs-Portfolio): Analysing global data job postings, salary trends and in-demand skills.
 - 📗 [Excel Data Analytics Portfolio](https://github.com/Abdulnor97/Excel-Data-Analytics-Portfolio): Exploring salary benchmarks and skill demand using Power Query, Power Pivot and Excel formulas.
