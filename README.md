@@ -1,13 +1,13 @@
-# Hi, I'm Abdul Nor  👋
+# Hi, I'm Abdulkadir Nor Salah  👋
 
  ### 📊 Junior Data Analyst | SQL · Excel · Power BI
 --- 
 ## 👨‍💻 About Me
-I am a self-taught data analyst who turns raw data into clear answers. Before moving into data, I worked at a local pharmacy, where I tracked inventory and sales and built dashboards to monitor stock. That taught me how data supports real daily decisions, and I want to bring that mindset to a data team.
+I am a self-taught data analyst who turns raw data into clear answers. Before moving into data, I worked at a local pharmacy, where I tracked inventory and sales for 12,000+ items and built a monthly interactive dashboard to monitor stock. That taught me how data supports real daily decisions, and I want to bring that mindset to a data team.
 
 
 ## 🔭 What I'm Up To
-- 🔭 **Working on:** Large-scale SQL projects (like a 5-million-row bank transactions analysis) and interactive Power BI dashboards.
+- 🔭 **Working on:** New SQL and Power BI portfolio projects, building on large-scale work like my 5-million-row bank transactions analysis.
 - 🌱 **Learning:** Python for data analysis and statistics.
 - 💬 **Ask me about:** SQL, PostgreSQL, Excel, Power BI, data cleaning and data visualization.
 - ⚡ **Fun fact:** I enjoy turning complex datasets into clear insights that support better decisions.
@@ -16,7 +16,7 @@ I am a self-taught data analyst who turns raw data into clear answers. Before mo
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-00758F?style=for-the-badge)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Power BI](https://github.com/Abdulnor97/Bank_Project_Analysis_Portofolio)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -24,12 +24,12 @@ I am a self-taught data analyst who turns raw data into clear answers. Before mo
 
 ## 📌 Featured Projects
 
-- 🏦 [Bank Transactions Analysis (SQL & Power BI)](https://github.com/Abdulnor97/Bank_Project_Analysis_Portofoli): Analysing 5 million synthetic banking transactions to explore growth, branch performance, customer channels and loan default risk.
+- 🏦 [Bank Transactions Analysis (SQL & Power BI)](https://github.com/Abdulnor97/Bank_Project_Analysis_Portfolio): Analysing 5 million synthetic banking transactions to explore growth, branch performance, customer channels and loan default risk.
 - 🏥 [Somali Cross-Border Healthcare Portfolio](https://github.com/Abdulnor97/Somali-Cross-Border-Healthcare-Portfolio): Exploring overseas healthcare spending and patient travel trends using Power BI and Excel.
 - 📈 [Power BI Data Jobs Portfolio](https://github.com/Abdulnor97/Power-BI-Data-Jobs-Portfolio): Analysing global data job postings, salary trends and in-demand skills.
 - 📗 [Excel Data Analytics Portfolio](https://github.com/Abdulnor97/Excel-Data-Analytics-Portfolio): Exploring salary benchmarks and skill demand using Power Query, Power Pivot and Excel formulas.
 - 🗄️ [SQL Data Analytics Portfolio](https://github.com/Abdulnor97/SQL-Data-Analytics-Portfolio): Practising PostgreSQL queries, relational data analysis, JOINs, CTEs and aggregations.
-- 👥 [Somali Youth Survey Portfolio](https://github.com/Abdulnor97/Somali_youth_survey_portofolio): Power BI dashboard exploring marriage delay, income and wedding costs among Somali youth.
+- 👥 [Somali Youth Survey Portfolio](https://github.com/Abdulnor97/Somali_youth_survey_portfolio): Power BI dashboard exploring marriage delay, income and wedding costs among Somali youth, built on synthetic survey data.
 ---
 
 ## 📫 Connect With Me
